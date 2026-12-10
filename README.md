@@ -12,7 +12,7 @@
 ## Install
 
 ```bash
-pip install git+https://github.com/retracn/pytrends-cloud
+pip install pytrends-apify   # or: pip install git+https://github.com/retracn/pytrends-cloud
 ```
 
 You need an Apify API token: create a [free Apify account](https://console.apify.com/sign-up), copy the token from [Settings → API & Integrations](https://console.apify.com/settings/integrations) and set `APIFY_TOKEN`, or pass `TrendReq(apify_token="...")`.
