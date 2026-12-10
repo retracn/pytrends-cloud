@@ -54,3 +54,21 @@ Each `build_payload` query runs once and is cached, so interest over time, regio
 More: [pytrends alternatives and the 429 error, explained](https://retracn.github.io/automationnation-actors/guides/pytrends-alternative/) · [Google Trends scrapers compared](https://retracn.github.io/automationnation-actors/compare/google-trends-scrapers/)
 
 Not affiliated with Google or the pytrends authors. MIT licensed.
+
+## Related drop-ins
+
+Other free, open-source fixes for popular libraries that broke, all by the same author:
+
+| Fixes | Install |
+|---|---|
+| [youtube-transcript-api that works on servers](https://github.com/retracn/youtube-transcript-cloud) | `pip install youtube-transcript-apify` |
+| [googlesearch-python with results again](https://github.com/retracn/googlesearch-cloud) | `pip install googlesearch-cloud` |
+| [youtube-search-python without the httpx proxies error](https://github.com/retracn/youtube-search-cloud) | `pip install youtube-search-cloud` |
+| [JobSpy with Google Jobs working](https://github.com/retracn/jobspy-google) | `pip install jobspy-google` |
+| [fast-flights without Google blocks](https://github.com/retracn/fast-flights-cloud) | `pip install fast-flights-cloud` |
+| [youtube-transcript (npm) in production](https://github.com/retracn/youtube-transcript-cloud-js) | `npm install youtube-transcript-cloud` |
+| [google-trends-api with dailyTrends working](https://github.com/retracn/google-trends-api-cloud) | `npm install google-trends-api-cloud` |
+| [app-store-scraper reviews past 500](https://github.com/retracn/app-store-scraper-cloud) | `npm install app-store-scraper-cloud` |
+| [Amadeus flight search after the shutdown](https://github.com/retracn/amadeus-cloud) | `npm install amadeus-cloud` |
+
+Prefer one connection for AI agents? The [AutomationNation MCP server](https://github.com/retracn/automationnation-mcp) gives Claude, Cursor and ChatGPT the same data as tools.

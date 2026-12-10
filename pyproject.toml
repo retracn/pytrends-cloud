@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pytrends-apify"
-version = "0.1.0"
+version = "0.1.1"
 description = "Drop-in replacement for pytrends: Google Trends data without 429 errors, from a hosted API."
 readme = "README.md"
 requires-python = ">=3.8"
